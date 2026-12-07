@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="description" content="Windmark Arena 是一款桌面与手机浏览器都可玩的俯视角弓箭生存竞技场原型。" />
+    <meta name="theme-color" content="#e8f4ef" />
+    <title>Windmark Arena｜俯视角弓箭生存竞技场</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: linear-gradient(160deg, #e8f4ef 0%, #d4ebe3 55%, #cfe0f0 100%); }
+      #game-root, #game-root canvas { width: 100%; height: 100%; touch-action: none; }
+      #game-root canvas { display: block; }
+    </style>
+  </head>
+  <body>
+    <div id="game-root"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
